@@ -2,6 +2,9 @@
 
 ## 📱 Étape 1 – Vérification de l'émulateur Android
 
+<img width="380" height="99" alt="1" src="https://github.com/user-attachments/assets/c34b6579-e75e-499d-99d1-5a3d8bfb3b50" />
+<img width="866" height="174" alt="2" src="https://github.com/user-attachments/assets/b37884f9-cef6-496f-9fbb-8d420aa7ffaa" />
+
 ```bash
 PS C:\Users\pc> adb devices
 List of devices attached
@@ -16,10 +19,12 @@ emulator-5554    device
 
 Deux tentatives de clonage ont été effectuées :
 
+<img width="866" height="174" alt="2" src="https://github.com/user-attachments/assets/c11893ed-8752-4e12-9731-93f60aa3031f" />
+
 ```bash
 git clone https://github.com/Ch0pin/medusa.git
-git clone https://github.com/Chopin/medusa.git   # ❌ erreur d'orthographe
-```
+<img width="443" height="283" alt="4" src="https://github.com/user-attachments/assets/c9200169-6e91-4367-9858-68f9894cfc8f" />
+
 
 ✅ **Le bon dépôt (Ch0pin/medusa) a été cloné avec succès :**
 
@@ -31,6 +36,9 @@ Receiving objects: 100% (4255/4255), 53.08 MiB | 2.5 MiB/s
 ---
 
 ## 🔍 Étape 3 – Vérification des processus via Frida
+
+<img width="443" height="283" alt="4" src="https://github.com/user-attachments/assets/df21ecd6-a6d2-42f8-86c5-6c22af0e738a" />
+<img width="722" height="207" alt="3" src="https://github.com/user-attachments/assets/0f1a087f-eb7f-4e7b-adc3-01cb97c86d8b" />
 
 ```bash
 frida-ps -U
@@ -52,9 +60,13 @@ frida-ps -U
 
 ## 🧩 Étape 4 – Lancement de Medusa et sélection du périphérique
 
+<img width="515" height="350" alt="5" src="https://github.com/user-attachments/assets/c85705ba-5eb3-4492-af11-4ab2017d0f2d" />
+<img width="430" height="377" alt="6" src="https://github.com/user-attachments/assets/e436de48-6fb3-4743-af3f-5c43437e11ff" />
+
 ```bash
 python medusa.py -p owasp.mstg.uncrackable2
 ```
+<img width="380" height="99" alt="1" src="https://github.com/user-attachments/assets/b0d5eb9f-a882-4c2f-b058-e40f5b796e23" />
 
 📌 **Medusa charge 124 modules disponibles.**
 
@@ -70,6 +82,8 @@ Available devices:
 
 ## 📱 Étape 5 – Inspection des propriétés du périphérique
 
+<img width="430" height="377" alt="6" src="https://github.com/user-attachments/assets/cc701ae7-ab8f-4e36-a96f-e1db3bd55050" />
+
 **Medusa affiche les propriétés système :**
 
 | Propriété                   | Valeur        | Notes                              |
@@ -84,12 +98,17 @@ C'est ce genre d'indice que l'application cible peut détecter.
 ---
 
 ## 🧪 Étape 6 – Lancement de l'application cible (DIVA)
+<img width="463" height="23" alt="7" src="https://github.com/user-attachments/assets/304342df-83ef-4233-ac24-386f2d303149" />
+
 
 ```bash
 (emulator-5554) medusa> run jakhar.aseem.diva
 ```
 
 ✅ **L'application DIVA s'ouvre et affiche son menu principal :**
+
+<img width="194" height="361" alt="8" src="https://github.com/user-attachments/assets/21511cc4-5ba8-4a6e-9d41-fea09c4b565b" />
+
 
 ```
 1. INSECURE LOGGING
