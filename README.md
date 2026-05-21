@@ -21,10 +21,6 @@ Deux tentatives de clonage ont été effectuées :
 
 <img width="866" height="174" alt="2" src="https://github.com/user-attachments/assets/c11893ed-8752-4e12-9731-93f60aa3031f" />
 
-```bash
-git clone https://github.com/Ch0pin/medusa.git
-<img width="443" height="283" alt="4" src="https://github.com/user-attachments/assets/c9200169-6e91-4367-9858-68f9894cfc8f" />
-
 
 ✅ **Le bon dépôt (Ch0pin/medusa) a été cloné avec succès :**
 
@@ -37,10 +33,16 @@ Receiving objects: 100% (4255/4255), 53.08 MiB | 2.5 MiB/s
 
 ## 🔍 Étape 3 – Vérification des processus via Frida
 
+```
+```
 <img width="443" height="283" alt="4" src="https://github.com/user-attachments/assets/df21ecd6-a6d2-42f8-86c5-6c22af0e738a" />
+```
+
 <img width="722" height="207" alt="3" src="https://github.com/user-attachments/assets/0f1a087f-eb7f-4e7b-adc3-01cb97c86d8b" />
+```
 
 ```bash
+
 frida-ps -U
 ```
 
